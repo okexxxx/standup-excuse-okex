@@ -1,5 +1,6 @@
 import fs from "fs";
 
+// Funny because it treats houseplants like workers negotiating a labor contract.
 const excuse =
   "My houseplants started a union and I'm in collective bargaining over water rights.";
 
